@@ -1,0 +1,5 @@
+# Created at 2025-09-28T19:33:22.479
+Boot Manifest-JAR contains absolute paths in classpath '\\wsl.localhost\Ubuntu-22.04\home\noor\projects\e-bazaar\server\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' is different type of Path
+
